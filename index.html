@@ -1,0 +1,89 @@
+<!--1. Create a page with all type of
+ordered list and one unordered list.
+2. Create a table with headings,
+captions and a few rows. One of
+heading should take at least 3
+columns.
+3. Create a contact me form with
+relevant details for your resume
+website.
+4. Use iFrame to add this video to
+your page.-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 5</title>
+  </head>
+  <body>
+    <h1>Ordered List</h1>
+    <ol>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+    </ol>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JS</li>
+    </ul>
+    <hr />
+    <h1>Creating table</h1>
+    <caption>
+      Student Information
+    </caption>
+    <table border="1">
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+      </tr>
+      <tr>
+        <td>Jishan</td>
+        <td>20</td>
+        <td>jishan@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Ahmad</td>
+        <td>23</td>
+        <td>ahmad@gmail.com</td>
+      </tr>
+      <tr>
+        <td colspan="3">This cell spans 3 columns</td>
+      </tr>
+    </table>
+
+    <form action="https://formspree.io/f/yourFormID" method="POST">
+      <label for="name">Full Name:</label><br />
+      <input type="text" id="name" name="name" required /><br /><br />
+
+      <label for="email">Email Address:</label><br />
+      <input type="email" id="email" name="email" required /><br /><br />
+
+      <label for="subject">Subject:</label><br />
+      <input type="text" id="subject" name="subject" required /><br /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="6" required></textarea
+      ><br /><br />
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <iframe
+      width="300"
+      height="200"
+      src="https://www.youtube.com/embed/EbMtJ_Rl_fA?si=Sqru4bRDoinrBHLL"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+    ></iframe>
+    <iframe
+      src="https://en.wikipedia.org/wiki/Sinking_of_SS_Princess_Alice"
+      width="300"
+      height="300"
+    ></iframe>
+  </body>
+</html>
